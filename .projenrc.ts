@@ -109,7 +109,7 @@ const project = new Project({
   },
 })
 
-project.package?.addField('packageManager', 'pnpm@12.27.0')
+project.package?.addField('packageManager', 'pnpm@12.28.0')
 project.package?.addField('publishConfig', {
   access: 'public',
   bin: {
