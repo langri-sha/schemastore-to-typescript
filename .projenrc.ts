@@ -28,7 +28,7 @@ const project = new Project({
       'debug@4.4.3',
       'env-paths@4.0.0',
       'es-main@1.4.0',
-      'got@16.3.1',
+      'got@16.3.2',
       'json-schema-to-typescript@16.0.0',
       'keyv-file@5.3.5',
       'keyv@5.6.0',
