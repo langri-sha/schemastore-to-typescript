@@ -37,7 +37,7 @@
     },
     {
       "name": "@types/node",
-      "version": "24.19.5",
+      "version": "26.6.12",
       "type": "build"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "name": "eslint",
-      "version": "10.16.0",
+      "version": "10.17.0",
       "type": "build"
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "name": "lint-staged",
-      "version": "17.7.0",
+      "version": "17.7.1",
       "type": "build"
     },
     {
@@ -72,7 +72,7 @@
     },
     {
       "name": "skills",
-      "version": "1.10.1",
+      "version": "1.12.2",
       "type": "build"
     },
     {
