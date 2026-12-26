@@ -38,7 +38,7 @@ const project = new Project({
       '@langri-sha/tsconfig@3.0.0',
       '@langri-sha/vitest@0.2.3',
       '@types/debug@4.1.13',
-      '@types/node@24.19.5',
+      '@types/node@26.6.12',
     ],
   },
   beachball: {
