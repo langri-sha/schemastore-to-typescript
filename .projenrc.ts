@@ -15,7 +15,7 @@ const project = new Project({
     keywords: ['cli', 'json-schema', 'schemastore', 'typescript'],
     license: 'MIT',
     licensed: true,
-    minNodeVersion: '26.15.0',
+    minNodeVersion: '26.15.1',
     repository:
       'git+https://github.com/langri-sha/schemastore-to-typescript.git',
     type: 'module',
