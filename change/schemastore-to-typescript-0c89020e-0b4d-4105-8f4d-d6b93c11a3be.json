@@ -1,0 +1,7 @@
+{
+  "type": "none",
+  "comment": "Raise minimum Node.js version to 26.15.1 (CVE-2026-143945)",
+  "packageName": "schemastore-to-typescript",
+  "email": "filip.dupanovic@gmail.com",
+  "dependentChangeType": "none"
+}
