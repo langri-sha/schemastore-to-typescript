@@ -1,0 +1,7 @@
+{
+  "type": "patch",
+  "comment": "Update dependency keyv-file to v5.3.6",
+  "packageName": "schemastore-to-typescript",
+  "email": "email not defined",
+  "dependentChangeType": "patch"
+}
