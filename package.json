@@ -47,7 +47,7 @@
     "got": "16.3.2",
     "json-schema-to-typescript": "16.0.0",
     "keyv": "5.6.0",
-    "keyv-file": "5.3.5"
+    "keyv-file": "5.3.6"
   },
   "devDependencies": {
     "@langri-sha/eslint-config": "0.13.0",
