@@ -297,7 +297,10 @@ test('names a closed object that has no members', async () => {
     "export interface Some {
       readonly ruby?: SomeRuby;
     }
-    export interface SomeRuby {}
+    export interface SomeRuby {
+      /** @jsii ignore */
+      [k: string]: never;
+    }
     "
   `)
 })
@@ -468,7 +471,10 @@ test('counts a closed object without members among the alternatives', async () =
     "export interface Some {
       readonly mode?: SomeModeOption1 | SomeModeOption2;
     }
-    export interface SomeModeOption1 {}
+    export interface SomeModeOption1 {
+      /** @jsii ignore */
+      [k: string]: never;
+    }
     export interface SomeModeOption2 {
       readonly level?: string;
     }
@@ -716,11 +722,13 @@ test('replaces a single-member allOf with its reference', async () => {
   })
 
   expect(ts).toMatchInlineSnapshot(`
-    "export interface Some {
+    "export type Policy = "auto" | "always" | "never";
+
+    export interface Some {
       /**
        * How to authenticate.
        */
-      readonly policy?: "auto" | "always" | "never";
+      readonly policy?: Policy;
     }
     "
   `)

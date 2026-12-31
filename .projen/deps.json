@@ -112,7 +112,7 @@
     },
     {
       "name": "json-schema-to-typescript",
-      "version": "16.0.0",
+      "version": "17.0.1",
       "type": "runtime"
     },
     {
