@@ -30,7 +30,7 @@ const project = new Project({
       'es-main@1.4.0',
       'got@16.3.2',
       'json-schema-to-typescript@16.0.0',
-      'keyv-file@5.3.5',
+      'keyv-file@5.3.6',
       'keyv@5.6.0',
     ],
     devDeps: [
