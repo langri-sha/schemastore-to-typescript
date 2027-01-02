@@ -29,7 +29,7 @@ const project = new Project({
       'env-paths@4.0.0',
       'es-main@1.4.0',
       'got@16.3.2',
-      'json-schema-to-typescript@16.0.0',
+      'json-schema-to-typescript@18.0.0',
       'keyv-file@5.3.6',
       'keyv@5.6.0',
     ],
